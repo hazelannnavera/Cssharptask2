@@ -1,0 +1,15 @@
+/workspaces/Cssharptask2/Myproject/bin/Debug/net8.0/Myproject
+/workspaces/Cssharptask2/Myproject/bin/Debug/net8.0/Myproject.deps.json
+/workspaces/Cssharptask2/Myproject/bin/Debug/net8.0/Myproject.runtimeconfig.json
+/workspaces/Cssharptask2/Myproject/bin/Debug/net8.0/Myproject.dll
+/workspaces/Cssharptask2/Myproject/bin/Debug/net8.0/Myproject.pdb
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.AssemblyInfoInputs.cache
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.AssemblyInfo.cs
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.csproj.CoreCompileInputs.cache
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.sourcelink.json
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.dll
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/refint/Myproject.dll
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.pdb
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/Myproject.genruntimeconfig.cache
+/workspaces/Cssharptask2/Myproject/obj/Debug/net8.0/ref/Myproject.dll
